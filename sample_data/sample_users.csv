@@ -1,0 +1,6 @@
+id,full_name,age,gender,height_cm,weight_kg,email,phone,fitness_goal,created_at
+1,Alex Morgan,28,Female,168.0,62.5,alex.morgan@example.com,+15550192834,Weight Loss,2026-07-01 08:00:00
+2,Rajesh Kumar,34,Male,175.0,81.0,rajesh.kumar@example.com,+919876543210,Stress Relief,2026-07-02 09:15:00
+3,Elena Rostova,22,Female,162.0,54.0,elena.r@example.com,+447700900077,Flexibility,2026-07-03 10:30:00
+4,David Chen,45,Male,180.0,88.5,david.chen@example.com,+15550143892,Back Pain Relief,2026-07-04 11:00:00
+5,Sophia Taylor,31,Female,170.0,65.0,sophia.t@example.com,+15550174829,General Fitness,2026-07-05 14:20:00

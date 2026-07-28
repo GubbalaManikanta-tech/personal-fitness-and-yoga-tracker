@@ -1,0 +1,11 @@
+id,user_id,date,activity_type,duration_minutes,distance_km,calories_burned,sleep_hours,notes
+1,1,2026-07-20,Running,35,4.5,320.5,7.5,Morning outdoor trail run.
+2,1,2026-07-21,Walking,45,3.2,180.0,8.0,Brisk evening walk in the park.
+3,1,2026-07-22,Workout,50,0.0,350.0,7.0,Upper body strength training.
+4,1,2026-07-23,Cycling,40,12.0,280.0,7.8,Stationary bike cardio session.
+5,1,2026-07-24,Running,30,4.0,300.0,6.5,Interval sprint session.
+6,2,2026-07-20,Walking,60,4.8,240.0,6.0,Stress reduction evening stroll.
+7,2,2026-07-21,Workout,40,0.0,260.0,7.2,Core stability routine.
+8,2,2026-07-22,Cycling,45,15.0,310.0,7.5,Outdoor road cycling.
+9,3,2026-07-20,Walking,30,2.5,130.0,8.5,Light restorative walk.
+10,3,2026-07-21,Workout,45,0.0,220.0,8.0,Full body dynamic stretch.

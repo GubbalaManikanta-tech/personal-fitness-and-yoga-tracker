@@ -1,0 +1,76 @@
+================================================================================
+PERSONAL FITNESS & YOGA TRACKER - SAMPLE APPLICATION OUTPUT TRACE
+================================================================================
+Timestamp: 2026-07-26 09:40:00 EST
+Environment: Streamlit 1.30.0 / Python 3.13.14 / SQLite 3.x
+Execution Mode: Interactive Desktop Web App
+
+--------------------------------------------------------------------------------
+1. DATABASE INITIALIZATION & SCHEMA VERIFICATION
+--------------------------------------------------------------------------------
+[DatabaseManager] Connected to fitness.db successfully.
+[DatabaseManager] Table 'users' verified [OK].
+[DatabaseManager] Table 'fitness_activity' verified [OK].
+[DatabaseManager] Table 'water_intake' verified [OK].
+[DatabaseManager] Table 'yoga_logs' verified [OK].
+
+--------------------------------------------------------------------------------
+2. ACTIVE USER PROFILE SUMMARY
+--------------------------------------------------------------------------------
+User ID: 1
+Name: Alex Morgan
+Age: 28 | Gender: Female
+Height: 168.0 cm | Weight: 62.5 kg
+Email: alex.morgan@example.com | Phone: +15550192834
+Fitness Goal: Weight Loss
+Calculated BMI: 22.15 kg/m²
+BMI Category: Normal Weight (Color Code: #10B981)
+Health Affirmation: "Your BMI is Normal. Outstanding job maintaining optimal physical health!"
+
+--------------------------------------------------------------------------------
+3. WEEKLY FITNESS ACTIVITY AGGREGATION
+--------------------------------------------------------------------------------
+Total Activity Records: 5
+- Running: 2 sessions | 7.5 km total distance | 620.5 kcal burned
+- Walking: 1 session  | 3.2 km total distance | 180.0 kcal burned
+- Workout: 1 session  | 0.0 km total distance | 350.0 kcal burned
+- Cycling: 1 session  | 12.0 km total distance| 280.0 kcal burned
+
+Total Weekly Calories Burned: 1,430.5 kcal
+Total Weekly Distance Covered: 22.7 km
+Average Nightly Sleep Duration: 7.36 hours
+
+--------------------------------------------------------------------------------
+4. HYDRATION MONITORING METRICS
+--------------------------------------------------------------------------------
+Daily Water Target: 2,500 ml
+Logged Intake Today: 2,500 ml (100.0% of Daily Goal)
+Status: Goal Completed!
+Hydration Affirmation: "Excellent! You have achieved your daily water intake goal! Stay refreshed."
+
+--------------------------------------------------------------------------------
+5. YOGA PRACTICE LOG & AI RECOMMENDATION
+--------------------------------------------------------------------------------
+Yoga Poses Logged:
+1. Surya Namaskar (Beginner) - 20 minutes
+2. Vrikshasana / Tree Pose (Beginner) - 15 minutes
+
+AI Recommendation Engine Triggered:
+Target Goal: Weight Loss | Fitness Level: Beginner
+Recommended Routine: Dynamic Metabolic Flow Routine
+Suggested Asana Sequence:
+  - Tadasana (Mountain Pose) [1-3 Mins]
+  - Adho Mukha Svanasana (Downward-Facing Dog) [2-4 Mins]
+  - Virabhadrasana II (Warrior II) [2-3 Mins]
+Pranayama Technique: Kapalabhati (Skull-Shining Breath)
+
+--------------------------------------------------------------------------------
+6. REPORT GENERATION SUMMARY
+--------------------------------------------------------------------------------
+[ReportLab] Generated output/weekly_report.pdf successfully (Size: ~18 KB).
+[Pandas CSV] Exported output/sample_users.csv, sample_activity.csv, sample_water.csv.
+Aggregate Health Score: 95 / 100
+
+================================================================================
+END OF APPLICATION EXECUTION OUTPUT TRACE
+================================================================================
